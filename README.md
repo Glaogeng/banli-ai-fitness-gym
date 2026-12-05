@@ -48,7 +48,7 @@ This product is built by the gym owner himself, for his own members, and tested 
 - Per-rep scoring (capped at 99 — there is no 100), with a three-level result: Standard / Needs attention / Correct
 - Voice corrections (members stand 1.2–1.8 m from the phone, so corrections are spoken, not just shown)
 - Personal calibration: the member's own range of motion is measured and used as their reference, and it adapts the more they train
-- **37 exercises currently supported** for camera coaching; exercises that cannot be measured reliably are kept in companion mode instead of being coached badly
+- **55 exercises currently supported** for camera coaching (37 with full per-dimension scoring, plus 18 fixed-machine exercises scored on depth and rhythm); exercises that cannot be measured reliably are kept in companion mode instead of being coached badly
 
 ### Exercise library
 - 876 exercises in the underlying library, each with start/end demonstration photos
